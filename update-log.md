@@ -1,4 +1,3 @@
-# update log
 most recent entries are located towards the top!
 
 ## 2024
