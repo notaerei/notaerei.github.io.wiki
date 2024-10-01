@@ -1,6 +1,9 @@
 most recent entries are located towards the top!
 
 ## 2024
+#### *10/01/2024*
+- [index.html] added some more quotes to the quote generator
+
 #### *09/19/2024*
 - added sound effects for clicking anywhere on the page, and transitioning between pages
 - added animations to site navigation and social media buttons
