@@ -2,6 +2,9 @@ most recent entries are located towards the top!
 
 ## 2024
 #### *10/01/2024*
+- [index.html] added even more more quotes to the quote generator + cleaned up code
+
+#### *10/01/2024*
 - [index.html] added some more quotes to the quote generator
 
 #### *09/19/2024*
