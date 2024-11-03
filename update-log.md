@@ -1,6 +1,14 @@
 most recent entries are located towards the top!
 
 ## 2024
+#### *11/02/2024*
+- implemented a marginally better looking placeholder site logo that brings you back to the home page if you click on it
+- added a few new songs to the music player
+- added a few new quotes to the quote generator
+- [about.html] updated some info in the bio section
+- [contact.html] organized the link masterlist by type
+- [index.html] updated recent youtube video
+
 #### *10/01/2024*
 - [index.html] added even more more quotes to the quote generator + cleaned up code
 
@@ -25,29 +33,24 @@ most recent entries are located towards the top!
 - [project.html] converted into a 'wip' page
 
 #### *07/22/2024*
-
 - [index.html] updated recent twitch stream
 
 #### *07/04/2024*
 - [index.html] brought the chat bot back, added a quote bot to the sidebar, moved the short welcome message to the sidebar, embedded my status.cafe status, and added a page hit counter to the navigation bar.
 
 #### *07/03/2024*
-
 - changed header layout; added a space for a future logo, a status bar, and moved the social media buttons elsewhere
 - overhauled the music player from scratch.  it functions, just doesn't look pretty
 - [about.html] updated selfies to be more recent
 - [index.html] updated recent youtube video + twitch stream
 
 #### *05/14/2024*
-
 - [index.html] updated recent twitch stream
 
 #### *05/09/2024*
-
 - [index.html] updated recent twitch stream
 
 #### *04/22/2024*
-
 - overhauled how this update log looks
 - fixed more broken buttons, and broken navigation links
 - fixed marquees so they actually scroll now
@@ -63,7 +66,6 @@ most recent entries are located towards the top!
 - temporarily removed the chat bot
 
 ## 2023
-
 #### *12/27/2023*
 - replaced chat bot pagedoll with a gif that doesn't cover up the main page container
 - created a placeholder response message when submitting a commission/contact form
