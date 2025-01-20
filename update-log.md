@@ -1,5 +1,9 @@
 most recent entries are located towards the top!
 
+## 2025
+#### *01/20/2025*
+- [index.html] updated recent youtube video + added some ddlc quotes to the quote generator
+
 ## 2024
 #### *11/02/2024*
 - implemented a marginally better looking placeholder site logo that brings you back to the home page if you click on it
