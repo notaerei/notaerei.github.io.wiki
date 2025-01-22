@@ -1,6 +1,11 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *01/22/2025*
+- [commissions.html] added some additional charges to the price overview
+- [commissions/terms.html] moved terms of service and use from commissions page to this new terms page + added a LOT more detail to terms
+- [gallery.html] added 2024 and 2023 art collections + fixed modal spacing
+
 #### *01/20/2025*
 - [index.html] updated recent youtube video + added some ddlc quotes to the quote generator
 
