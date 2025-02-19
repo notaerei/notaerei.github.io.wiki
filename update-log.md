@@ -1,6 +1,10 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *02/19/2025*
+- [blog.html] created this new blog page
+- [index.html] updated recent youtube video
+
 #### *01/22/2025*
 - [commissions.html] added some additional charges to the price overview
 - [commissions/terms.html] moved terms of service and use from commissions page to this new terms page + added a LOT more detail to terms
