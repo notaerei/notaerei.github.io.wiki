@@ -1,6 +1,9 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *03/06/2025*
+- [index.html] updated recent youtube video
+
 #### *02/19/2025*
 - [blog.html] created this new blog page
 - [index.html] updated recent youtube video
