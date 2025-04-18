@@ -1,6 +1,10 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *04/19/2025*
+- [about.html] updated some information under background, and updated photos.
+- [index.html] updated recent youtube video & twitch stream.
+
 #### *03/06/2025*
 - [index.html] updated recent youtube video
 
