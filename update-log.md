@@ -1,9 +1,18 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *05/30/2025*
+- removed chat bot from all pages.  replaced with a live chat feed hosted by [chattable](https://iframe.chat) instead
+- [commissions.html] noticed a bug where submitting a form will not update on the backend anymore.  until this is fixed, a notice has been put up and the submit button has been removed.  all commission requests should go through [my old commission form](https://docs.google.com/forms/d/1qoOxsMidcy3iXVtCkL7I3TistakKwvqPgBa_gCR-T-o/edit) until further notice
+- [contact.html] the bug on the commission page applies to the contact page as well.  the new live chat feed has been added to this page as an alternative form of anonymous contact.  a notice has been put up on this page with the submit button removed as well
+- [gallery.html] fully added 2022 and 2021 art collections, as well as some pieces from 2018, 2019, and 2020
+- [index.html] updated recent twitch stream, and moved the status bar to the right so you can actually see the twitch stream section without having to scroll down
+- [index.html] the quote generator is now its own separate container, and automatically loads quotes upon refresh.  also fixed a lot of typos
+- [index.html] made a temporary placeholder button for sharing
+
 #### *04/19/2025*
-- [about.html] updated some information under background, and updated photos.
-- [index.html] updated recent youtube video & twitch stream.
+- [about.html] updated some information under background, and updated photos
+- [index.html] updated recent youtube video & twitch stream
 
 #### *03/06/2025*
 - [index.html] updated recent youtube video
