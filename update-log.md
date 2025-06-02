@@ -1,6 +1,11 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *06/01/2025*
+- [diary.html] renamed from [blog.html].  added page navigation buttons and a table of contents.  imported two old entries from neocities site, then added one new entry
+- [gallery.html] fixed bug where clicking on pieces wouldn't enlarge them.
+- [index.html] added [diary.html] to sitemap in sidebar
+
 #### *05/30/2025*
 - removed chat bot from all pages.  replaced with a live chat feed hosted by [chattable](https://iframe.chat) instead
 - created an official site buttom + stamp!  feel free to add these to your website linking back to mine.
