@@ -1,6 +1,11 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *06/03/2025*
+- [commissions.html] removed old order form and replaced it with a new form hosted by [tally.so](https://tally.so/).
+- [contact.html] same change as above.
+- [diary.html] imported 11 old entries from neocities site.
+
 #### *06/01/2025*
 - [diary.html] renamed from [blog.html].  added page navigation buttons and a table of contents.  imported two old entries from neocities site, then added one new entry
 - [gallery.html] fixed bug where clicking on pieces wouldn't enlarge them.
