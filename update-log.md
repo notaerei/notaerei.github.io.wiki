@@ -1,7 +1,7 @@
 most recent entries are located towards the top!
 
 ## 2025
-#### *06/04/2025*
+#### *07/01/2025*
 - `gallery.html` added a 2025 exhibit.
 - `index.html` rearranged and updated the layout.  added a site inspiration section.
 
