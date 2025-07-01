@@ -2,6 +2,10 @@ most recent entries are located towards the top!
 
 ## 2025
 #### *06/04/2025*
+- `gallery.html` added a 2025 exhibit.
+- `index.html` rearranged and updated the layout.  added a site inspiration section.
+
+#### *06/04/2025*
 - `commissions/terms.html` stylized to be more minimalistic.
 - `diary.html` imported 8 old entries from neocities site.
 - `index.html` added `piloting.html` to sitemap in sidebar.
