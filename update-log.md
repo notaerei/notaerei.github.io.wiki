@@ -2,7 +2,7 @@ most recent entries are located towards the top!
 
 ## 2025
 #### *07/17/2025*
-- moved the site button initially from `index.html` to the header of all pages.
+- moved the site buttons initially from `index.html` to the header of all pages.
 - `gallery/2025.html` updated with three new pieces.
 - `index.html` moved the webmaster note and sitemap to their own little windows outside of the main container.
 - `projects.html` created this new projects page!
