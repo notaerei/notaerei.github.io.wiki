@@ -1,6 +1,10 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *07/21/2025*
+- `index.html` added more quotes to the quote generator
+- `index.html` updated the recent youtube video
+
 #### *07/17/2025*
 - moved the site buttons initially from `index.html` to the header of all pages.
 - `gallery/2025.html` updated with three new pieces.
