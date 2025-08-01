@@ -1,6 +1,9 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *08/01/2025*
+- `gallery/2025.html` updated with a new piece.
+
 #### *07/21/2025*
 - `index.html` added more quotes to the quote generator
 - `index.html` updated the recent youtube video
