@@ -1,6 +1,9 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *08/04/2025*
+- `index.html` updated the recent youtube video
+
 #### *08/01/2025*
 - `gallery/2025.html` updated with a new piece.
 - `index.html` added a placeholder loading screen.
