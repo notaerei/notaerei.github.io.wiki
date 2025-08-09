@@ -1,6 +1,12 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *08/08/2025*
+- brushed on a slightly new coat of paint around the site!  added tooltips to many links, altered the site logo, and most images now have a high contrast pink filter
+- `about.html` added the site inspiration section from `index.html` into an outside window + removed the lengthy biography
+- `bible.html` created this new section dedicated to a kinnie bible.  added `../papilio.html` among a few other site links, but nothing is really on them for now
+- `index.html` implemented new borders around containers, moved around some sections of the main container, changed some font sizes, added a webring section, and added a little button section
+
 #### *08/04/2025*
 - `index.html` updated the recent youtube video
 
