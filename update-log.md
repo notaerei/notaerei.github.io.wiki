@@ -1,6 +1,10 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *09/02/2025*
+- `gallery.html` updated with a new piece
+- `index.html` updated the recent youtube video and twitch stream
+
 #### *08/08/2025*
 - brushed on a slightly new coat of paint around the site!  added tooltips to many links, altered the site logo, and most images now have a high contrast pink filter
 - `about.html` added the site inspiration section from `index.html` into an outside window + removed the lengthy biography
@@ -11,8 +15,8 @@ most recent entries are located towards the top!
 - `index.html` updated the recent youtube video
 
 #### *08/01/2025*
-- `gallery/2025.html` updated with a new piece.
-- `index.html` added a placeholder loading screen.
+- `gallery/2025.html` updated with a new piece
+- `index.html` added a placeholder loading screen
 
 #### *07/21/2025*
 - `index.html` added more quotes to the quote generator
