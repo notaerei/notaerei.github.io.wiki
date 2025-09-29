@@ -1,6 +1,10 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *09/29/2025*
+- `index.html` updated the recent youtube video and twitch stream
+- `index.html` fixed issue where the webring window would overlap the webmaster's note + chatbox windows on smaller screens
+
 #### *09/05/2025*
 - `bible.html` created this section within `about.html`, which (for now) just includes buttons that don't lead to anything...
 - `bible/book-of/papilio.html` ...except this page, which isn't exactly finished but is at least presentable
