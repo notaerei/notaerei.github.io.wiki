@@ -1,6 +1,11 @@
 most recent entries are located towards the top!
 
 ## 2025
+#### *12/29/2025*
+- added new default font for all pages, courtesy of my dear friend rian who gifted me [my dream font](https://www.wendymurphy.online/projects/rose-tinted)
+- fixed marquees to be more functional + practical
+- `index.html` slightly changed formatting of webring section
+
 #### *09/29/2025*
 - `index.html` updated the recent youtube video and twitch stream
 - `index.html` fixed issue where the webring window would overlap the webmaster's note + chatbox windows on smaller screens
