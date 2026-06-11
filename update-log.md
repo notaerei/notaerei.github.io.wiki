@@ -1,5 +1,11 @@
 most recent entries are located towards the top!
 
+## 2026
+#### *06/10/2026*
+- `index.html` updated the recent youtube video and twitch stream
+- `index.html` added `webspace.html` to the sitemap
+- `webspace.html` created this section which doesn't have much for now but can be publicly viewed
+
 ## 2025
 #### *12/29/2025*
 - added new default font for all pages, courtesy of my dear friend rian who gifted me [my dream font](https://www.wendymurphy.online/projects/rose-tinted)
